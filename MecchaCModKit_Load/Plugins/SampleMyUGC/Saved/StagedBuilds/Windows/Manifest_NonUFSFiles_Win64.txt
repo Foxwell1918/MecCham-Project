@@ -1,0 +1,2 @@
+MecchaCModKit_Load/Plugins/SampleMyUGC/SampleMyUGC.uplugin	2026-06-09T22:26:09.525Z
+MecchaCModKit_Load/Plugins/SampleMyUGC.upluginmanifest	2026-06-09T23:15:00.723Z

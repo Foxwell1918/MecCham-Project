@@ -1,0 +1,22 @@
+{
+	"Contents": [
+		{
+			"File": "../../../MecchaCModKit_Load/Plugins/SampleMyUGC/SampleMyUGC.uplugin",
+			"Descriptor": 
+			{
+				"FileVersion": 3,
+				"Version": 1,
+				"VersionName": "1.0",
+				"FriendlyName": "SampleMyUGC",
+				"Description": "",
+				"Category": "Other",
+				"CreatedBy": "",
+				"CreatedByURL": "",
+				"DocsURL": "",
+				"MarketplaceURL": "",
+				"SupportURL": "",
+				"CanContainContent": true
+			}
+		}
+	]
+}

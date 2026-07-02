@@ -1,0 +1,15 @@
+MecchaCModKit_Load/Plugins/SampleMyUGC/AssetRegistry.bin	2026-06-09T23:14:57.701Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Maps/MyMap.uexp	2026-06-09T23:14:54.533Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Maps/MyMap.umap	2026-06-09T23:14:54.532Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Material/M_Simple.uasset	2026-06-09T23:14:57.505Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Material/M_Simple.uexp	2026-06-09T23:14:57.509Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/ball1.uasset	2026-06-09T23:14:54.548Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/ball1.ubulk	2026-06-09T23:14:54.548Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/ball1.uexp	2026-06-09T23:14:54.549Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/saikoro1.uasset	2026-06-09T23:14:54.528Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/saikoro1.ubulk	2026-06-09T23:14:54.528Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Mesh/saikoro1.uexp	2026-06-09T23:14:54.529Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Texture/ball_Base_color.uasset	2026-06-09T23:14:54.558Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Texture/ball_Base_color.ubulk	2026-06-09T23:14:54.557Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Texture/ball_Base_color.uexp	2026-06-09T23:14:54.559Z
+MecchaCModKit_Load/Plugins/SampleMyUGC/Content/Paks/Windows/SampleMyUGCMecchaCModKit_Load-Windows.pak	2026-06-09T23:15:01.249Z

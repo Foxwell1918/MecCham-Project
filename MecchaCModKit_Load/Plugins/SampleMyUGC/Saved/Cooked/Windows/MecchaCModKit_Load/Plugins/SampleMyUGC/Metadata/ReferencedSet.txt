@@ -1,0 +1,6 @@
+# Version 1
+/samplemyugc/maps/mymap
+/samplemyugc/material/m_simple
+/samplemyugc/mesh/ball1
+/samplemyugc/mesh/saikoro1
+/samplemyugc/texture/ball_base_color
